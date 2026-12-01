@@ -7,6 +7,13 @@ const images = [
   "./assets/project-1/bubble3.png",
   "./assets/project-1/lips.png",
   "./assets/project-1/storm.png",
+  "./assets/project-1/eye.png",
+  "./assets/project-1/and.png",
+  "./assets/project-1/writing.png",
+  "./assets/project-1/e.png",
+  "./assets/project-1/at.png",
+  "./assets/project-1/forever.png",
+  "./assets/project-1/always.png",
 ];
 
 const spacing = 60; // Distance between images on desktop
