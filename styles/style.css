@@ -873,11 +873,15 @@ a.nav-link-primary:hover {
 
 .nav-branding {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   justify-content: space-between;
   padding-left: var(--padding-tiny);
   padding-right: var(--padding-tiny);
-  align-items: flex-start; /* Semi-transparent background for better readability */
+  align-items: center; /* Semi-transparent background for better readability */
+}
+
+.time-container {
+  display: none;
 }
 
 .nav-branding-group {
@@ -2017,14 +2021,20 @@ to keep your styles reusable and consistent.
     gap: var(--gap-ultra);
   }
 
+  /* Desktop adjustments */
   .nav-branding {
     flex-direction: row;
+    align-items: flex-start;
   }
 
   .nav-branding-logo {
     width: 7rem;
-    padding-left: 16px;
+    padding-left: 1rem;
     /* TODO: Adjust the width of the logo on large devices here. */
+  }
+
+  .time-container {
+    display: block;
   }
 
   .hero {
