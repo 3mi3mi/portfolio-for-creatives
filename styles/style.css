@@ -1054,8 +1054,7 @@ a.nav-link-primary:hover {
   overflow: hidden;
   white-space: nowrap;
   padding: 0.7rem 0;
-  border-top: 0.5px solid #91828b;
-  border-bottom: 0.5px solid #91828b;
+
   font-size: 0.9rem;
   margin-bottom: 0rem;
   mix-blend-mode: difference;
@@ -1293,10 +1292,10 @@ a.nav-link-primary:hover {
 
 /* intro text */
 .about-intro-right {
-  margin-bottom: 8rem;
+  margin-bottom: 6rem;
 }
 .about-intro-left {
-  margin-bottom: 6rem;
+  margin-bottom: 4rem;
 }
 .about-intro-text {
   font-size: 2rem;
@@ -1313,7 +1312,7 @@ a.nav-link-primary:hover {
 
 .about-image-sticky {
   position: sticky;
-  top: 7rem;
+  top: 6rem;
   width: 100%;
 }
 
@@ -1343,7 +1342,7 @@ a.nav-link-primary:hover {
 }
 
 .about-content h3 {
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   font-weight: inherit;
   margin: 0 0 0.5rem;
   color: #fff;

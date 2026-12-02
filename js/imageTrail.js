@@ -1,19 +1,19 @@
 // CUSTOMIZE THESE
 
 const images = [
-  "./assets/project-1/skully.png",
-  "./assets/project-1/bubble.png",
-  "./assets/project-1/bubble2.png",
-  "./assets/project-1/bubble3.png",
-  "./assets/project-1/lips.png",
-  "./assets/project-1/storm.png",
-  "./assets/project-1/eye.png",
-  "./assets/project-1/and.png",
-  "./assets/project-1/writing.png",
-  "./assets/project-1/e.png",
-  "./assets/project-1/at.png",
-  "./assets/project-1/forever.png",
-  "./assets/project-1/always.png",
+  "./assets/image-trail-images/skully.png",
+  "./assets/image-trail-images/bubble.png",
+  "./assets/image-trail-images/bubble2.png",
+  "./assets/image-trail-images/bubble3.png",
+  "./assets/image-trail-images/lips.png",
+  "./assets/image-trail-images/storm.png",
+  "./assets/image-trail-images/eye.png",
+  "./assets/image-trail-images/and.png",
+  "./assets/image-trail-images/writing.png",
+  "./assets/image-trail-images/e.png",
+  "./assets/image-trail-images/at.png",
+  "./assets/image-trail-images/forever.png",
+  "./assets/image-trail-images/always.png",
 ];
 
 const spacing = 60; // Distance between images on desktop
