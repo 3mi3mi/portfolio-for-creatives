@@ -72,7 +72,7 @@
     </header>
 
     <section class="about-layout">
-      <!-- LEFT COLUMN -->
+      <!-- left -->
       <div class="about-left">
         <div class="about-intro-left">
           <p class="about-intro-text">
@@ -125,11 +125,11 @@
           <h3><span class="symbol">👓 </span> education & experience</h3>
 
           <div class="about-row">
-            <span class="grey"
+            <span
               ><a
                 href="https://www.are.na/em-l"
                 target="_blank"
-                class="nav-link-other-grey"
+                class="nav-link-other"
                 >Brainchild</a
               >
               (Practicum)</span
@@ -175,16 +175,16 @@
             <span> April—July 2024 </span>
           </div>
           <div class="about-row">
-            <span class="grey"
+            <span
               ><a
                 href="https://www.asianartsculture.ca/"
                 target="_blank"
-                class="nav-link-other-grey"
+                class="nav-link-other"
                 >Asian Arts & Cultre Society</a
               >
               (Lead Volunteer)</span
             >
-            <span class="grey"> 2022—2026</span>
+            <span> 2022—2026</span>
           </div>
           <br /><br />
           <h3><span class="symbol">🏆 </span> recognition</h3>
@@ -262,10 +262,24 @@
             <span class="grey">BC Achievement Scholarship</span>
             <span class="grey">2023 </span>
           </div>
+          <br /><br />
+          <h3><span class="symbol">🞷</span> xtra</h3>
+          <div class="about-row">
+            <span>mbti</span>
+            <span>enfp</span>
+          </div>
+          <div class="about-row">
+            <span>zodiac animal</span>
+            <span>rooster</span>
+          </div>
+          <div class="about-row">
+            <span>favourite pokémon</span>
+            <span>shuppet</span>
+          </div>
         </div>
       </div>
 
-      <!-- RIGHT COLUMN -->
+      <!-- right -->
       <div class="about-right">
         <div class="about-intro-right">
           <p class="about-intro-text">
@@ -286,7 +300,99 @@
         </div>
       </div>
     </section>
+    <section class="about-love">
+      <h3 class="about-intro-text">things I love & projects I admire</h3>
+      <div class="about-love-grid">
+        <div class="about-love-item">
+          <img
+            src="assets/about/about-love/mechatok.jpg"
+            alt="Mechatok— Expression On Your Face MV"
+          />
+          <a
+            href="https://www.youtube.com/watch?v=gQehpVrU4-o"
+            target="_blank"
+            class="nav-link-other"
+            >mechatok— expression on your face mv</a
+          >
+        </div>
 
+        <div class="about-love-item">
+          <img
+            src="assets/about/about-love/tidepool.jpg"
+            alt="Describe your project"
+          />
+          <span>tidepooling</span>
+          <p><span class="symbol">⚲</span> salt spring island</p>
+        </div>
+        <div class="about-love-item">
+          <img
+            src="assets/about/about-love/ginseng-museum.jpg"
+            alt="Ginseng Museum"
+          />
+          <a
+            href="https://ginsengmuseum.com/"
+            target="_blank"
+            class="nav-link-other"
+            >ginseng museum</a
+          >
+        </div>
+        <div class="about-love-item">
+          <img
+            src="assets/about/about-love/xav.jpg"
+            alt="Describe your project"
+          />
+          <span>concerts</span>
+          <p>xaviersobased shot by me (2023)</p>
+        </div>
+        <div class="about-love-item">
+          <img
+            src="assets/about/about-love/q-hayashida.jpg"
+            alt="Describe your project"
+          />
+          <span
+            >artwork by
+            <a
+              href="https://en.wikipedia.org/wiki/Q_Hayashida"
+              target="_blank"
+              class="nav-link-other"
+              >q hayashida</a
+            ></span
+          >
+        </div>
+
+        <div class="about-love-item">
+          <img
+            src="assets/about/about-love/creepcast.jpg"
+            alt="Describe your project"
+          />
+          <a
+            href="https://www.youtube.com/@CreepPodcast"
+            target="_blank"
+            class="nav-link-other"
+            >creepcast</a
+          >
+          <p>w/ wendigoon & meatcanyon</p>
+        </div>
+      </div>
+    </section>
+    <div id="myID" class="bottomMenu hide">
+      <a href="#" class="back-to-top-button">⇈ nowhere to go but up</a>
+    </div>
+
+    <script>
+      myID = document.getElementById("myID");
+
+      var myScrollFunc = function () {
+        var y = window.scrollY;
+        if (y >= 950) {
+          myID.className = "bottomMenu show";
+        } else {
+          myID.className = "bottomMenu hide";
+        }
+      };
+
+      window.addEventListener("scroll", myScrollFunc);
+    </script>
     <script>
       function updateClock() {
         const now = new Date();
@@ -308,9 +414,7 @@
     <script>
       const aboutImages = [
         "assets/about/emilyn.jpg",
-        "assets/about/about-02.jpg",
-        "assets/about/about-03.jpg",
-        "assets/about/about-05.jpg",
+        "assets/about/emilyn-2.jpg",
       ];
 
       const aboutPhoto = document.getElementById("about-photo");

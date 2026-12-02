@@ -22,8 +22,7 @@
   width: 100%;
   height: auto;
   transition:
-    filter 0.35s ease,
-    transform 0.4s ease,
+    filter 0.09s ease,
     opacity 0.35s ease;
 }
 
