@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Intro — Emilyn Lai</title>
+    <meta
+      name="description"
+      content="Emilyn Lai is a Vancouver-based graphic designer interested in branding, visual communication, illustration, and creating thrilling experiences through design."
+    />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="assets/branding-images/favicon.svg"
+    />
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="assets/branding-images/favicon.png"
+    />
+    <meta property="og:image" content="screenshot.jpg" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+
+  <body class="about-page">
+    <header class="hero-header">
+      <ul class="nav-branding">
+        <!-- Logo (standalone LI) -->
+        <li class="nav-branding-item">
+          <ul class="nav-branding-group">
+            <li class="nav-branding-item">
+              <a href="index.html" class="nav-link-primary">emilynlai.online</a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-branding-item">
+          <ul class="nav-branding-group">
+            <li class="nav-branding-item">
+              <a href="about.html" class="nav-link-primary-active">(intro)</a>
+            </li>
+            <li class="nav-branding-item">
+              <a href="index.html" class="nav-link-primary">work</a>
+            </li>
+            <li class="nav-branding-item">
+              <a href="archive.html" class="nav-link-primary">archive</a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-branding-item">
+          <ul class="nav-branding-group">
+            <li class="nav-branding-item">
+              <div class="timezone-clock">
+                <span>YVR</span>
+                <time id="local-time">00:00:00 AM</time>
+              </div>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </header>
+
+    <ul class="about-grid">
+      <li class="about-grid-text">
+        <p class="large-paragraph">
+          Hello, I'm Emilyn.<span class="grey"> (she/her)</span>
+        </p>
+        <p class="large-paragraph-indent">
+          I'm a designer & artist based in Vancouver, BC. My background in
+          illustration continues to shape my approach to graphic design and
+          brand identity. I love finding ways for the two to play off each
+          other, especially when the <span class="grey">bizarre</span> gets to
+          dance with the <span class="grey">beautiful</span>.
+        </p>
+        <p class="large-paragraph-indent-2">
+          My work is influenced by underground music, fashion, and internet
+          culture, as well as my 🇰🇷/🇨🇳 heritage, and a short chapter in 🇯🇵.
+        </p>
+        <p class="large-paragraph-indent-2">
+          Outside of design, I'm a resolute ambivert with an affinity for spicy
+          food.
+        </p>
+      </li>
+      <li class="profile-img">
+        <div class="profile-img">
+          <span class="point top left"></span>
+          <span class="point top right"></span>
+          <span class="point bottom left"></span>
+          <span class="point bottom right"></span>
+
+          <figure>
+            <img
+              src="assets/about/polaroid1.jpg"
+              class="about-grid-image"
+              alt="Describe your image"
+            />
+          </figure>
+        </div>
+      </li>
+      <li class="draggable-sticker">
+        <span class="point top left"></span>
+        <span class="point top right"></span>
+        <span class="point bottom left"></span>
+        <span class="point bottom right"></span>
+        <img src="assets/about/baby-em.jpg" alt="Decorative sticker" />
+      </li>
+    </ul>
+    <div class="details-grid">
+      <h3>instagram, linkedin, behance</h3>
+    </div>
+    <div class="details-grid">
+      <div class="details-list">
+        <h3>
+          <span class="symbol">🎓</span>
+          <span class="scramble" data-value="education & experience"
+            >education & experience</span
+          >
+        </h3>
+
+        <ul>
+          <li class="grey-detail">
+            <span>Brainchild (Practicum)</span>
+            <span><em>coming soon</em></span>
+          </li>
+          <li>
+            <span>Capilano Courier (On-call Illustrator)</span>
+            <span>2025—Present</span>
+          </li>
+          <li>
+            <span>Capilano University (IDEA School of Design)</span>
+            <span>2023—Present</span>
+          </li>
+          <li>
+            <span>Hokkaido School of Art & Design (Study Abroad)</span>
+            <span>April—July 2024</span>
+          </li>
+          <li class="grey-detail">
+            <span>Asian Arts & Cultre Society (Lead Volunteer)</span>
+            <span>2022—2026</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="details-list">
+        <h3>
+          <span class="symbol">👌</span>
+          <span class="scramble" data-value="recognition">recognition</span>
+        </h3>
+
+        <ul>
+          <li>
+            <span>Applied Arts (Entire Design Program / Conflux Corps)</span>
+            <span>June 2026</span>
+          </li>
+          <li>
+            <span
+              >Applied Arts (Entire Design Program / Fruition Movement)</span
+            >
+            <span>June 2026</span>
+          </li>
+          <li>
+            <span
+              >DesCan Salazar Award (Student Branding / Fruition Movement)</span
+            >
+            <span>May 2026</span>
+          </li>
+          <li class="grey-detail">
+            <span>Dean's List + 4.07 GPA</span>
+            <span>2023—2026</span>
+          </li>
+          <li class="grey-detail">
+            <span>Emily Carr Scholarship</span>
+            <span>2023</span>
+          </li>
+          <li class="grey-detail">
+            <span> BC Achievement Scholarship</span>
+            <span>2023</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="details-grid">
+      <!-- Column 1: Details -->
+      <div class="details-list">
+        <h3>
+          <span class="symbol">🯉 </span
+          ><span class="scramble" data-value="specs">specs</span>
+        </h3>
+
+        <ul>
+          <li>
+            <span>mbti</span>
+            <span>enfp</span>
+          </li>
+          <li>
+            <span>zodiac animal</span>
+            <span>rooster</span>
+          </li>
+          <li>
+            <span>fav pokémon</span>
+            <span>shuppet</span>
+          </li>
+          <li>
+            <span>fav colour</span>
+            <span>pink</span>
+          </li>
+          <li>
+            <span># of piercings</span>
+            <span>6</span>
+          </li>
+          <li>
+            <span>fav emojis</span>
+            <span>🐒💋🩷🤓🧟‍♀️🤞</span>
+          </li>
+          <li>
+            <span>concerts attended</span>
+            <span>34</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Column 2: Links -->
+      <div class="details-faves">
+        <h3>things i LOVE</h3>
+
+        <ul>
+          <li>
+            <a
+              href="https://www.youtube.com/watch?v=gQehpVrU4-o"
+              target="_blank"
+              class="nav-link-other"
+            >
+              Expression On Your Face - Mechatok <span>↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom-image">
+      <img src="assets/about/bb.png" alt="bizzare, beautiful." />
+    </div>
+
+    <script>
+      function updateClock() {
+        const now = new Date();
+
+        const time = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Vancouver",
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: true,
+        }).format(now);
+
+        document.getElementById("local-time").textContent = time;
+      }
+
+      updateClock();
+      setInterval(updateClock, 1000);
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const letters =
+          "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%&*";
+
+        document.querySelectorAll(".scramble").forEach((element) => {
+          const originalText = element.textContent.trim();
+          let iteration = 0;
+
+          const interval = setInterval(() => {
+            element.textContent = originalText
+              .split("")
+              .map((letter, index) => {
+                if (letter === " ") return " ";
+                if (index < iteration) return originalText[index];
+
+                return letters[Math.floor(Math.random() * letters.length)];
+              })
+              .join("");
+
+            if (iteration >= originalText.length) {
+              clearInterval(interval);
+              element.textContent = originalText;
+            }
+
+            iteration += 0.5;
+          }, 20);
+        });
+      });
+    </script>
+    <script>
+      document.querySelectorAll(".draggable-sticker").forEach((sticker) => {
+        let isDragging = false;
+        let offsetX = 0;
+        let offsetY = 0;
+
+        sticker.addEventListener("pointerdown", (e) => {
+          isDragging = true;
+
+          const rect = sticker.getBoundingClientRect();
+
+          offsetX = e.clientX + window.scrollX - sticker.offsetLeft;
+          offsetY = e.clientY + window.scrollY - sticker.offsetTop;
+
+          sticker.setPointerCapture(e.pointerId);
+        });
+
+        sticker.addEventListener("pointermove", (e) => {
+          if (!isDragging) return;
+
+          const x = e.clientX + window.scrollX - offsetX;
+          const y = e.clientY + window.scrollY - offsetY;
+
+          sticker.style.left = `${x}px`;
+          sticker.style.top = `${y}px`;
+        });
+
+        sticker.addEventListener("pointerup", () => {
+          isDragging = false;
+        });
+
+        sticker.addEventListener("pointercancel", () => {
+          isDragging = false;
+        });
+      });
+    </script>
+  </body>
+</html>

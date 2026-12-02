@@ -107,12 +107,12 @@
   --font-family-heading: "Cossette Texte", sans-serif;
   --font-family-project-title: "Cossette Texte", serif;
   /* Core Colours */
-  --color-text-primary: #f0c9e1;
-  --color-text-secondary: #f0c9e1;
-  --color-accent-primary: #f0c9e1;
+  --color-text-primary: #fff;
+  --color-text-secondary: #fff;
+  --color-accent-primary: #fff;
   --color-accent-secondary: #ff5cc0;
-  --color-overlay-primary: #ff5cc155;
-  --color-highlight: #f0c9e1;
+  --color-overlay-primary: #74686f;
+  --color-highlight: #fff;
   --color-fallback: #ff5cc0; /* Fallback color for glitch effect on 404 page */
   /* Backgrounds */
   --color-bg: #0b0b0b;
@@ -121,29 +121,29 @@
 
   --color-bg-holding-page: #ff5cc0;
   /* Headings */
-  --h1-color: #f0c9e1;
-  --h2-color: rgba(240, 201, 225, 0.6);
-  --h3-color: #f0c9e1;
-  --h4-color: #f0c9e1;
-  --h5-color: rgba(240, 201, 225, 0.6);
-  --h6-color: rgba(240, 201, 225, 0.6);
+  --h1-color: #fff;
+  --h2-color: #74686f;
+  --h3-color: #fff;
+  --h4-color: #fff;
+  --h5-color: #74686f;
+  --h6-color: #74686f;
   /* Special Text Colours */
-  --color-text-holding-title: rgba(240, 201, 225, 0.6);
-  --color-text-project-category: rgba(240, 201, 225, 0.6);
-  --color-text-project-description: rgba(240, 201, 225, 0.5);
-  --color-text-project-description-bright: #f0c9e1;
-  --color-text-project-sidebar: rgba(240, 201, 225, 0.6);
-  --color-text-project-title: #f0c9e1;
-  --color-text-work-grid-title: #f0c9e1;
+  --color-text-holding-title: #74686f;
+  --color-text-project-category: #74686f;
+  --color-text-project-description: #74686f;
+  --color-text-project-description-bright: #fff;
+  --color-text-project-sidebar: #74686f;
+  --color-text-project-title: #fff;
+  --color-text-work-grid-title: #fff;
   /* Link States */
-  --color-link: #f0c9e1;
+  --color-link: #fff;
   --color-link-hover: #ff5cc0;
-  --color-link-visited: #f0c9e1;
+  --color-link-visited: #fff;
   /* Navigation */
-  --color-nav-link: #f0c9e1;
-  --color-nav-link-other: #f0c9e1;
+  --color-nav-link: #fff;
+  --color-nav-link-other: #fff;
   --color-nav-link-hover: #ff5cc0;
-  --color-nav-link-active: #f0c9e1;
+  --color-nav-link-active: #fff;
   --color-nav-arrow: #ff5cc0;
   --color-nav-arrow-hover: #000;
   --color-nav-arrow-stroke: #ff5cc0;
@@ -162,8 +162,8 @@
   );
   /* Special Elements */
   --color-icon-heart: #ff5cc0;
-  --color-text-holding-footer: #f0c9e1;
-  --color-bg-selection: #F0C9E1fff;
+  --color-text-holding-footer: #fff;
+  --color-bg-selection: #ffffff;
   --color-shadow-stroke: rgba(0, 0, 0, 0.4);
   /* Assets */
   --image-noise-texture: url(/assets/temp/noise.svg);
@@ -579,8 +579,8 @@ sup {
   font-family: var(--font-family-heading);
   line-height: 1.25;
   margin-bottom: 0.8rem;
-  color: var(--color-bg);
-  letter-spacing: -0.06rem;
+  color: var(--color-accent-primary);
+  letter-spacing: -0.1rem;
   font-weight: normal;
   text-wrap: balance;
 }
@@ -589,8 +589,8 @@ sup {
   font-family: var(--font-family-heading);
   line-height: 1.25;
   margin-bottom: 0.8rem;
-  color: var(--color-bg);
-  letter-spacing: -0.06rem;
+  color: var(--color-accent-primary);
+  letter-spacing: -0.1rem;
   font-weight: normal;
   text-wrap: balance;
 }
@@ -599,8 +599,8 @@ sup {
   font-family: var(--font-family-heading);
   line-height: 1.2;
   margin-bottom: 0.6rem;
-  color: var(--color-bg);
-  letter-spacing: -0.06rem;
+  color: var(--color-accent-primary);
+  letter-spacing: -0.1rem;
   font-weight: normal;
   text-wrap: balance;
 }
@@ -665,7 +665,7 @@ sup {
   padding: 1rem 1rem 0rem 1.2rem;
   background: rgba(11, 11, 11, 0.3);
   backdrop-filter: blur(8px);
-  border: 0.5px solid rgba(240, 201, 225, 0.5);
+  border: 0.5px solid #74686f;
   z-index: 1;
   box-sizing: border-box;
   mix-blend-mode: difference;
@@ -679,7 +679,7 @@ sup {
   padding: 1rem 1rem 1rem 1rem;
   background: rgba(11, 11, 11, 0.3);
   backdrop-filter: blur(8px);
-  border: 0.5px solid rgba(240, 201, 225, 0.5);
+  border: 0.5px solid #74686f;
   z-index: 1;
   box-sizing: border-box;
   mix-blend-mode: difference;
@@ -705,14 +705,8 @@ a {
   text-decoration: none;
 }
 a:link {
-  color: #f0c9e1;
+  color: #fff;
   text-decoration: none; /* Removes underline */
-}
-
-/* Visited link — after a user clicks and returns */
-a:visited {
-  color: #f0c9e1;
-  text-decoration: none;
 }
 
 /* Hover — when a user hovers their mouse over the link */
@@ -902,7 +896,7 @@ a.nav-link-primary:hover {
   justify-content: right;
   gap: 0.3rem;
   font-size: 0.9rem;
-  color: rgba(240, 201, 225, 0.6);
+  color: #74686f;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
@@ -932,7 +926,7 @@ a.nav-link-primary:hover {
   padding: 0.7rem 1rem 1rem 1rem;
   background: rgba(11, 11, 11, 0.5);
   backdrop-filter: blur(8px);
-  border: 0.5px solid rgba(240, 201, 225, 0.5);
+  border: 0.5px solid #74686f;
   z-index: 1;
   box-sizing: border-box;
   overflow-wrap: break-word;
@@ -944,8 +938,8 @@ a.nav-link-primary:hover {
   width: var(--point-size, 8px);
   aspect-ratio: 1;
   border-radius: 0%;
-  border: 0.5px solid rgba(240, 201, 225, 0.5);
-  background-color: rgb(240, 201, 225);
+  border: 0.5px solid #74686f;
+  background-color: #fff;
   z-index: 1;
 }
 
@@ -1057,12 +1051,12 @@ a.nav-link-primary:hover {
   overflow: hidden;
   white-space: nowrap;
   padding: 0.7rem 0;
-  border-top: 0.5px solid rgba(240, 201, 225, 0.6);
-  border-bottom: 0.5px solid rgba(240, 201, 225, 0.6);
+  border-top: 0.5px solid #74686f;
+  border-bottom: 0.5px solid #74686f;
   font-size: 0.9rem;
   margin-bottom: 0rem;
   mix-blend-mode: difference;
-  color: #f0c9e1;
+  color: #fff;
   position: relative;
   z-index: 999;
   background-color: #000;
@@ -1187,7 +1181,7 @@ a.nav-link-primary:hover {
 /* Project container for background and padding */
 .project-container {
   background: var(--color-bg); /* Set project background color */
-  border: 1px #f0c9e1;
+  border: 1px #fff;
   border-radius: 5px;
   /* corner-shape: notch; */
 }
@@ -1272,14 +1266,14 @@ a.nav-link-primary:hover {
 /* -------------------------------------------------------------------------- */
 
 .about-page {
-  background: var(--color-accent-secondary);
+  background: var(--color-bg);
 }
 /* Grid container for the About section */
 .about-grid {
   display: grid;
   grid-template-columns: 0.6fr 1fr 1fr;
   grid-gap: 1rem;
-  background: var(--color-accent-secondary);
+  background: var(--color-bg);
   padding: var(--padding-small);
   flex: 1;
 }
@@ -1290,7 +1284,7 @@ a.nav-link-primary:hover {
   grid-row: 1 / 1; /* Image spans the first row */
   align-items: center;
   backdrop-filter: blur(0px);
-  border: 0.5px solid rgba(240, 201, 225, 0.5);
+  border: 0.5px solid #74686f;
   width: auto; /* Scales down on small screens, never scales past original size */
   max-height: 400px; /* Maintains aspect ratio */
   display: block; /* Removes tiny whitespace gap underneath the image */
@@ -1318,7 +1312,7 @@ a.nav-link-primary:hover {
   padding: var(--padding-small);
   padding-top: 1.5rem;
   border-top: 0.5px solid rgba(240, 201, 225, 0.2);
-  margin-top: 2rem;
+  margin-top: 1.8rem;
 }
 
 .details-list h3 {
@@ -1333,9 +1327,6 @@ a.nav-link-primary:hover {
   margin: 0;
 }
 
-.grey-detail {
-  color: rgba(240, 201, 225, 0.5);
-}
 .scramble {
   display: inline-block;
 }
@@ -1369,7 +1360,7 @@ a.nav-link-primary:hover {
   cursor: grab;
   touch-action: none;
   user-select: none;
-  border: 0.5px solid rgba(240, 201, 225, 0.5);
+  border: 0.5px solid #74686f;
 }
 
 .draggable-sticker img {
@@ -1380,6 +1371,134 @@ a.nav-link-primary:hover {
 
 .draggable-sticker:active {
   cursor: grabbing;
+}
+
+/* new about page, december 1*/
+
+/* main layoutt */
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 2vw;
+  padding: var(--padding-medium);
+  align-items: stretch;
+  margin-top: 2rem;
+}
+
+/*  l and r columns */
+
+.about-left,
+.about-right {
+  min-width: 0;
+}
+
+/* intro text */
+.about-intro-right {
+  margin-bottom: 8rem;
+}
+.about-intro-left {
+  margin-bottom: 6rem;
+}
+.about-intro-text {
+  font-size: 2rem;
+  font-family: var(--font-family-heading);
+  line-height: 1.25;
+  margin-bottom: 0.8rem;
+  color: var(--color-accent-primary);
+  letter-spacing: -0.1rem;
+  font-weight: normal;
+  text-wrap: balance;
+}
+
+/* about image */
+
+.about-image-sticky {
+  position: sticky;
+  top: 7rem;
+  width: 100%;
+}
+
+.about-image-sticky img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  max-height: 400px;
+}
+#about-photo {
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+#about-photo:hover {
+  filter: saturate(0.9) contrast(1.2);
+  transform: rotate(-0.4deg) scale(1.01);
+}
+
+/* left COLUMN CONTENT */
+
+.about-content {
+  font-size: 1.2rem;
+  line-height: 1.15;
+  margin-top: 0rem;
+}
+
+.about-content h3 {
+  font-size: 1.5rem;
+  font-weight: inherit;
+  margin: 0 0 0.5rem;
+  color: #fff;
+}
+
+.about-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid #74686f;
+  padding: 0.5rem 0;
+  font-size: 0.9rem;
+  line-height: 1.3;
+}
+
+.about-row:last-child {
+  border-bottom: 1px solid #74686f;
+}
+
+@media screen and (max-width: 768px) {
+  .about-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 0rem;
+    padding: var(--padding-small);
+    margin-top: 0.5rem;
+  }
+  .about-intro-text {
+    font-size: 1.3rem;
+    letter-spacing: -0.06rem;
+  }
+  .about-left,
+  .about-right {
+    display: contents;
+  }
+
+  .about-intro-left {
+    order: 1;
+    margin-bottom: 0;
+  }
+
+  .about-intro-right {
+    order: 3;
+    margin-bottom: 0;
+  }
+
+  .about-image-sticky {
+    order: 2;
+    position: static;
+  }
+
+  .about-content {
+    order: 4;
+  }
 }
 
 /* 
@@ -1502,7 +1621,7 @@ a.nav-link-primary:hover {
 
 .footer-fineprint {
   font-size: 0.875rem; /* Slightly smaller for disclaimers or captions */
-  color: #f0c9e1; /* Themed color */
+  color: #fff; /* Themed color */
 }
 
 /* New item badges */
@@ -1516,10 +1635,10 @@ a.nav-link-primary:hover {
   font-family: "Cossette Texte";
   font-size: 11px;
   font-weight: 300;
-  color: #f0c9e1;
+  color: #fff;
   border-width: 1px;
   border-style: solid;
-  border-color: #f0c9e1;
+  border-color: #fff;
   border-image: none;
   padding: 5px 10px;
   border-radius: 3px;
@@ -1683,11 +1802,27 @@ a.nav-link-primary:hover {
 .project-item {
   font-size: 0.8rem;
   line-height: 1.3;
-  color: #f0c9e1;
+  color: #fff;
 }
 
 .grey {
-  color: rgba(240, 201, 225, 0.6);
+  color: #74686f;
+}
+.nav-link-other-grey {
+  color: #74686f;
+  text-decoration: underline;
+  display: inline-block;
+  transform-origin: center;
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+a.nav-link-other-grey:hover {
+  color: #ff5cc0;
+  filter: blur(2px);
+  transition:
+    filter 0.3s ease,
+    transform 0.3s ease;
+  transform: rotate(-3deg) scale(1.15);
 }
 /*
 
