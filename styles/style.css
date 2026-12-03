@@ -231,7 +231,6 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  padding-top: 2.1rem; /* Adds space at the top for fixed headers or navbars */
 }
 
 /* ------------------------------- */
@@ -240,7 +239,9 @@ body {
 /* ------------------------------- */
 
 ::selection {
-  background: #ff0000;
+  background: var(
+    --color-accent-secondary
+  ); /* Uses your custom color for highlighted text */
   /* Uses your custom color for highlighted text */
 }
 
@@ -457,13 +458,11 @@ svg {
 /* Heading Styles (h1 - h6) */
 
 h1 {
-  font-size: 3rem;
-  font-family: var(--font-family-heading);
-  line-height: 1.2;
+  font-size: 1rem;
   margin-bottom: 1rem;
-  color: var(--h1-color);
-  letter-spacing: -0.03rem;
-  font-weight: normal;
+  line-height: 1.2;
+  color: var(--h3-color);
+  letter-spacing: -0.02em;
 }
 
 h2 {
@@ -755,7 +754,7 @@ a.nav-link-primary-active {
 
 a.nav-link-primary-active:hover {
   color: var(--color-nav-link-hover);
-  filter: blur(2px);
+
   transition:
     filter 0.3s ease,
     transform 0.3s ease;
@@ -885,7 +884,9 @@ a.nav-link-primary:hover {
   flex-direction: row;
 }
 .nav-branding-item {
-  padding: 0.3rem;
+  padding-top: 0.3rem;
+  padding-right: 0.3rem;
+  padding-left: 0.3rem;
   font-size: 0.9rem;
 }
 
@@ -899,7 +900,7 @@ a.nav-link-primary:hover {
   justify-content: right;
   gap: 0.3rem;
   font-size: 0.9rem;
-  color: #91828b;
+  color: #fff;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
@@ -907,7 +908,7 @@ a.nav-link-primary:hover {
 .new-hero-headline-wrapper {
   display: flex;
   align-items: flex-start;
-  margin: auto 0 1.7rem 1rem;
+  margin: auto 0 0.7rem 1rem;
 
   width: fit-content;
   max-width: 35vw;
@@ -920,7 +921,6 @@ a.nav-link-primary:hover {
   z-index: 1;
   box-sizing: border-box;
   overflow-wrap: break-word;
-  mix-blend-mode: difference;
 }
 .point {
   position: absolute;
@@ -1340,13 +1340,10 @@ a.nav-link-primary:hover {
   grid-template-columns: 1fr 1fr;
   border-top: 1px solid #91828b;
   padding: 0.5rem 0;
-  font-size: 0.9rem;
+  font-size: 0.7rem;
   line-height: 1.3;
 }
 
-.about-row:last-child {
-  border-bottom: 1px solid #91828b;
-}
 /*about love section*/
 
 .about-love {
@@ -1365,6 +1362,9 @@ a.nav-link-primary:hover {
   align-items: flex-start;
   gap: var(--gap-tiny);
   margin-bottom: 1rem;
+}
+.about-love span {
+  font-size: 0.9rem;
 }
 .about-love-item p {
   margin: 0;
@@ -1677,6 +1677,7 @@ a.nav-link-primary:hover {
 /* Project details section */
 .project-details {
   width: 100%;
+  margin-top: 2rem;
   padding: var(--padding-tiny);
   background: var(
     --color-bg
@@ -1895,7 +1896,7 @@ For common layout or effects, continue using the base utility classes
 to keep your styles reusable and consistent.
 */
 .archive-headline {
-  margin-top: var(--padding-small);
+  margin-top: var(--padding-medium);
   margin-bottom: 1.2rem;
 }
 
@@ -1957,7 +1958,7 @@ to keep your styles reusable and consistent.
   }
 
   h1 {
-    font-size: 4.275rem;
+    font-size: 1.5rem;
   }
 
   h2 {
@@ -1972,6 +1973,17 @@ to keep your styles reusable and consistent.
   .h2-full-width {
     width: 70%;
     padding: var(--padding-small);
+  }
+  .about-row {
+    font-size: 0.9rem;
+  }
+  .about-love span {
+    font-size: 0.8rem;
+  }
+  /* nav bar adjustments */
+  .nav-branding-item {
+    padding: 0.3rem;
+    font-size: 0.9rem;
   }
 
   /* ----------------------------- */
@@ -2021,7 +2033,7 @@ to keep your styles reusable and consistent.
   }
 
   .hero {
-    min-height: 85vh;
+    min-height: 90vh;
   }
 
   .hero-headline-wrapper {

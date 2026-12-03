@@ -36,8 +36,8 @@
 /* Project title */
 
 .masonry-item h3 {
-  margin: 0.65rem 0 0.1rem;
-  font-size: 0.82rem;
+  margin: 0.5rem 0 0.1rem;
+  font-size: 0.8rem;
   line-height: 1.15;
 }
 
@@ -45,7 +45,7 @@
 
 .masonry-item p {
   margin: 0;
-  font-size: 0.78rem;
+  font-size: 0.7rem;
   line-height: 1.2;
   color: var(--h5-color);
 }
