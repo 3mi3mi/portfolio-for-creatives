@@ -9,9 +9,6 @@ const images = [
   "./assets/image-trail-images/storm.png",
   "./assets/image-trail-images/eye.png",
   "./assets/image-trail-images/and.png",
-  "./assets/image-trail-images/writing.png",
-  "./assets/image-trail-images/e.png",
-  "./assets/image-trail-images/at.png",
   "./assets/image-trail-images/forever.png",
   "./assets/image-trail-images/always.png",
 ];
@@ -22,7 +19,7 @@ const imageSize = 80; // Maximum image width and height in pixels
 
 // IMAGE TRAIL CONSTRAINED TO HERO
 
-const hero = document.querySelector(".hero");
+const hero = document.querySelector(".image-trail-section");
 
 if (hero) {
   // Preload images
