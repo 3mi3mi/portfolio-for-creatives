@@ -9,6 +9,7 @@ const images = [
   "./assets/image-trail-images/storm.png",
   "./assets/image-trail-images/eye.png",
   "./assets/image-trail-images/and.png",
+
   "./assets/image-trail-images/forever.png",
   "./assets/image-trail-images/always.png",
 ];
@@ -119,11 +120,11 @@ if (hero) {
   let mobileInterval = null;
 
   if (isMobile()) {
-    for (let i = 0; i < 8; i++) {
-      setTimeout(spawnRandom, i * 200);
+    for (let i = 0; i < 4; i++) {
+      setTimeout(spawnRandom, i * 1000);
     }
 
-    mobileInterval = setInterval(spawnRandom, 800);
+    mobileInterval = setInterval(spawnRandom, 2000);
   }
 
   // Pause mobile spawning when page is hidden
@@ -134,7 +135,7 @@ if (hero) {
       clearInterval(mobileInterval);
       mobileInterval = null;
     } else if (mobileInterval === null) {
-      mobileInterval = setInterval(spawnRandom, 800);
+      mobileInterval = setInterval(spawnRandom, 2000);
     }
   });
 

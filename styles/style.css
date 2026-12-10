@@ -29,13 +29,6 @@
 /* You can add your own fonts here, but be mindful of performance */
 /* ------------------------------- */
 
-/* TODO: Replace these Google Fonts with the ones you want to use on your site. */
-/* Remember, the more fonts you load, the longer it can take for your page to load. */
-
-@import url("https://fonts.googleapis.com/css2?family=Cossette+Titre:wght@400;700&display=swap");
-
-@import url("https://fonts.googleapis.com/css2?family=Cossette+Texte:wght@400;700&display=swap");
-
 @import url("https://fonts.googleapis.com/css2?family=Cossette+Texte:wght@400;700&display=swap");
 
 @import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Symbols+2&display=swap");
@@ -53,29 +46,6 @@
 /* 🔗 Imported Stylesheets */
 /* These are external CSS files that add extra effects to your site. */
 /* ------------------------------- */
-
-/* TODO: Delete any stylesheets you don't plan to use on your site. */
-
-/* File for animation effects that make elements move (e.g., flying) */
-@import url("make-something-fly.css");
-
-/* File for animation effects that make elements blink */
-@import url("make-something-blink.css");
-
-/* File for adding a smooth animated gradient background */
-@import url("animated-gradient.css");
-
-/* File for adding a glitch animation to your 404 error page */
-@import url("error.css");
-
-/* File for adding text stroke (outline) effect */
-@import url("text-stroke.css");
-
-/* File for adding stroke shadow effect around text */
-@import url("stroke-shadow.css");
-
-/* File with extra experimental styles (e.g., fun animations or effects) */
-@import url("experiments.css");
 
 /* File for adding a scroll-to-top button or effect */
 @import url("scroll-to-top.css");
@@ -103,9 +73,9 @@
 
 :root {
   /* Typography */
-  --font-family-body: "Cossette Texte", sans-serif;
-  --font-family-heading: "Cossette Texte", sans-serif;
-  --font-family-project-title: "Cossette Texte", serif;
+  --font-family-body: "Cossette Texte";
+  --font-family-heading: "Cossette Texte";
+  --font-family-project-title: "Cossette Texte";
   /* Core Colours */
   --color-text-primary: #fff;
   --color-text-secondary: #fff;
@@ -113,7 +83,7 @@
   --color-accent-secondary: #ff5cc0;
   --color-overlay-primary: #91828b;
   --color-highlight: #fff;
-  --color-fallback: #ff5cc0; /* Fallback color for glitch effect on 404 page */
+  --color-fallback: #ff5cc0;
   /* Backgrounds */
   --color-bg: #0b0b0b;
   --color-bg-about: #0b0b0b;
@@ -153,18 +123,12 @@
   --color-bg-project-description: #0b0b0b;
   --color-bg-sidebar-project: #0b0b0b;
   --color-bg-sidebar-work: #0b0b0b;
-  --color-gradient-hero: linear-gradient(90deg, #ff00ff, #00ffff);
-  --color-gradient-project-details: linear-gradient(
-    -225deg,
-    #ff057c 0%,
-    #8d0b93 50%,
-    #321575 100%
-  );
+
   /* Special Elements */
   --color-icon-heart: #ff5cc0;
   --color-text-holding-footer: #fff;
   --color-bg-selection: #ffffff;
-  --color-shadow-stroke: rgba(0, 0, 0, 0.4);
+
   /* Assets */
   --image-noise-texture: url(/assets/temp/noise.svg);
   /* Animation Durations */
@@ -492,7 +456,7 @@ h5 {
   line-height: 1.2;
   margin-bottom: 0.7rem;
   color: var(--h5-color);
-  text-transform: lowercase;
+  text-transform: uppercase;
 }
 
 h6 {
@@ -535,15 +499,9 @@ sup {
 
 /* Main hero headline — usually sits in the intro section */
 .hero-headline {
-  margin: var(--padding-small);
-  margin-top: 3rem;
-  mix-blend-mode: difference;
-  font-size: 1rem;
-  max-width: 50ch;
+  margin-bottom: 1.2rem;
+  font-size: 2rem;
   text-wrap: balance;
-  position: absolute;
-
-  text-align: left;
 }
 
 /* Large project title — appears on individual project pages */
@@ -560,10 +518,9 @@ sup {
 /* Project description text — pairs with the project title */
 .project-description {
   font-size: 1rem;
-  line-height: 1.2;
+  line-height: 1.3;
   color: var(--color-text-project-description-bright);
   margin-bottom: 0.5rem;
-  line-height: 1.2rem;
 }
 
 /* 🧱 Full-width headings — useful in layouts that span edge-to-edge */
@@ -642,6 +599,8 @@ sup {
 .link-subtext {
   margin-top: 0.3rem;
   margin-bottom: 0.2rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
 }
 
 .extra-dark-text {
@@ -687,20 +646,20 @@ sup {
   mix-blend-mode: difference;
   margin-bottom: 1rem;
 }
+/*
 ██   ██ ██    ██ ██████  ███████ ██████  ██      ██ ███    ██ ██   ██ ███████ 
 ██   ██  ██  ██  ██   ██ ██      ██   ██ ██      ██ ████   ██ ██  ██  ██      
 ███████   ████   ██████  █████   ██████  ██      ██ ██ ██  ██ █████   ███████ 
 ██   ██    ██    ██      ██      ██   ██ ██      ██ ██  ██ ██ ██  ██       ██ 
 ██   ██    ██    ██      ███████ ██   ██ ███████ ██ ██   ████ ██   ██ ███████ 
 
-
+*/
 
 /* -------------------------------------------------------------------------- */
 /* 🔗 Hyperlink Styles — LVHFA                                                */
 /* LVHFA = Link, Visited, Hover, Focus, Active                                */
 /* These are the five main states a hyperlink can be in                       */
 /* -------------------------------------------------------------------------- */
-
 
 a {
   color: inherit;
@@ -760,24 +719,25 @@ a.nav-link-primary-active {
 }
 
 a.nav-link-primary-active:hover {
-  color: var(--color-nav-link-hover);
+  color: var(--h2-color);
 
+  filter: blur(1px);
   transition:
-    filter 0.3s ease,
-    transform 0.3s ease;
-  transform: rotate(-3deg) scale(1.15);
+    filter 0.2s ease,
+    transform 0.2s ease;
+  transform: skew(-15deg);
 }
 
 a.nav-link-other {
   color: var(--color-nav-link-other);
-  text-decoration: underline;
+
   display: inline-block;
   transform-origin: center;
   transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 a.nav-link-other:hover {
-  color: #ff5cc0;
-  text-decoration: underline;
+  color: #f4ffa3;
+
   filter: blur(1px);
   transition:
     filter 0.3s ease,
@@ -841,17 +801,15 @@ a.nav-link-primary:hover {
 /* Great place for first impression and personal branding                    */
 /* -------------------------------------------------------------------------- */
 
-/* ─── Cursor trail ──────────────────────────────────────── */
-
 .hero {
   position: relative;
-  overflow: hidden;
+  overflow: visible;
   width: 100%;
-  height: 50vh;
-  min-height: 40vh;
+  max-height: 10vh;
   display: flex;
   flex-direction: column;
   flex: 0 0 auto;
+  margin-top: 1.5rem;
 }
 
 .hero-header {
@@ -911,24 +869,10 @@ a.nav-link-primary:hover {
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
-
-.new-hero-headline-wrapper {
-  display: flex;
-  align-items: flex-start;
-  margin: auto 0 0.7rem 1rem;
-
-  width: fit-content;
-  max-width: 35vw;
-  min-width: 200px;
-
-  padding: 0.7rem 1rem 1rem 1rem;
-  background: rgba(11, 11, 11, 0.5);
-  backdrop-filter: blur(8px);
-  border: 0.5px solid #91828b;
-  z-index: 1;
-  box-sizing: border-box;
-  overflow-wrap: break-word;
+.hero-headline-wrapper {
+  padding-bottom: var(--padding-small);
 }
+
 .point {
   position: absolute;
   box-sizing: border-box;
@@ -1043,6 +987,10 @@ a.nav-link-primary:hover {
 /* These styles create the layout for your work portfolio and project pages    */
 /* The goal is to showcase your projects and provide a responsive, clean UI  */
 /* -------------------------------------------------------------------------- */
+.work-page {
+  padding: var(--padding-medium);
+  padding-bottom: 0rem;
+}
 .marquee {
   width: 100%;
   overflow: hidden;
@@ -1245,7 +1193,7 @@ a.nav-link-primary:hover {
   grid-template-columns: 1fr 1fr;
   column-gap: 2vw;
   align-items: stretch;
-  margin-top: 2rem;
+  margin-top: 5rem;
 }
 
 /*  l and r columns */
@@ -1308,8 +1256,8 @@ a.nav-link-primary:hover {
 }
 
 .about-content h3 {
-  font-size: 1.25rem;
-  font-weight: 700;
+  font-size: 1rem;
+  text-transform: uppercase;
   margin: 0 0 0.5rem;
   color: #fff;
 }
@@ -1317,29 +1265,37 @@ a.nav-link-primary:hover {
 .about-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
 
-  padding: 0.5rem 0;
-  font-size: 0.7rem;
+  font-size: 0.8rem;
+}
+.about-row span {
+  line-height: 1.75;
+}
+.about-list {
+  line-height: 1.5;
 }
 
 /*about love section*/
 
 .about-love {
-  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--h2-color);
 }
 .about-love-grid {
   margin-top: 2rem;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   grid-template-rows: repeat(2, auto);
-  gap: var(--gap-tiny);
+  gap: 0.5rem;
 }
 .about-love-item {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: var(--gap-tiny);
-  margin-bottom: 1rem;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.8rem;
 }
 .about-love-image {
   width: 100%;
@@ -1348,12 +1304,12 @@ a.nav-link-primary:hover {
   border-radius: 0.25rem;
 }
 .about-love span {
-  font-size: 0.9rem;
+  font-size: 0.8rem;
 }
 .about-love-item p {
   margin: 0;
-  font-size: 0.78rem;
-  line-height: 1.2;
+  font-size: 0.8rem;
+  line-height: 1.1;
   color: var(--h5-color);
 }
 
@@ -1422,6 +1378,8 @@ a.nav-link-primary:hover {
   height: 40vh;
   min-height: 400px;
   overflow: hidden;
+  justify-content: center;
+  display: flex;
 
   background: #363436;
   background-image: radial-gradient(#000 1px, transparent 1px);
@@ -1429,20 +1387,89 @@ a.nav-link-primary:hover {
 }
 
 .image-trail-content {
-  position: absolute;
   bottom: 0.25rem;
   left: 1rem;
   z-index: 10;
+  justify-content: center;
+  display: flex;
+}
+.image-trail-text {
+  font-size: 0.6rem;
+  color: #f0e8e8;
+  line-height: 1.2;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  text-align: center;
+  z-index: 0;
 }
 
-.footer-global {
-  display: grid;
-  grid-template-columns: 1fr; /* Single column layout */
-  grid-gap: 3rem; /* Consistent spacing between sections */
-  min-height: 30vh; /* Allows footer to expand based on content, no fixed height */
-  margin-top: 1rem; /* Adds space above the footer */
+.footer {
+  width: 100%;
+  padding: var(--padding-small);
+  padding-top: var(--padding-medium);
+  padding-bottom: var(--padding-medium);
 
-  padding: var(--padding-small); /* Internal spacing */
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 2fr;
+  grid-template-areas: "index socials contact about";
+  gap: 1rem;
+
+  font-size: 0.8rem;
+  line-height: 1.5;
+  border-top: 1px solid var(--h2-color);
+}
+
+/* Grid areas */
+.footer-index {
+  grid-area: index;
+}
+
+.footer-socials {
+  grid-area: socials;
+}
+
+.footer-contact {
+  grid-area: contact;
+}
+
+.footer-about {
+  grid-area: about;
+}
+
+/* Typography */
+.footer p {
+  margin: 0;
+  font-size: 0.8rem;
+  text-wrap: balance;
+}
+
+.footer-heading {
+  margin-bottom: 0.8rem !important;
+  text-transform: uppercase;
+}
+
+.footer-symbol {
+  margin-bottom: 1rem !important;
+}
+
+.footer-updated {
+  margin-top: 1rem !important;
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+  .footer {
+    padding: 2rem 1.5rem;
+
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "about about"
+      "index socials"
+      "contact contact";
+
+    gap: 2rem 1rem;
+  }
 }
 
 /* Note: Using 'fr' units ensures proper scaling across devices */
@@ -1464,46 +1491,6 @@ a.nav-link-primary:hover {
   grid-column: 2 / 1;
   grid-row: 2 / 2;
 }
-/* -------------------------------------------------------------------------- */
-/* 🌊 FULL-WIDTH BOTTOM SECTION                                               */
-/* Typically used for copyright/legal information                             */
-/* -------------------------------------------------------------------------- */
-.footer-full-width {
-  grid-column: 1 / 4;
-  grid-row: 4 / 5;
-  text-align: center; /* Center copyright text */
-  align-self: end; /* Push to bottom */
-}
-
-/* ------------------------------- */
-/* 📜 Reusable footer list styles */
-/* ------------------------------- */
-.footer-list {
-  margin-bottom: 2rem;
-}
-.footer-awards-list {
-  margin-bottom: 2rem;
-}
-.footer-works-list {
-  margin-bottom: 2rem;
-}
-.footer-socials-list {
-  margin-bottom: 2rem;
-}
-.footer-lg-image {
-  border: 1px solid #727272;
-  border-radius: 50%;
-  justify-content: flex-start;
-  align-items: center;
-  width: 55rem;
-  height: 28rem;
-  display: flex;
-  position: relative;
-  overflow: clip;
-}
-/* -------------------------------------------------------------------------- */
-/* 📏 Footer Item Spacing                                                     */
-/* -------------------------------------------------------------------------- */
 
 /* Apply this class to ALL list items (awards, works, social, bullets) */
 .footer-item {
@@ -1511,31 +1498,9 @@ a.nav-link-primary:hover {
   margin-bottom: 0.25rem;
 }
 
-/* ------------------------------- */
-/* ▪️ Bullet List Style */
-/* Square bullets with compact spacing */
-/* ------------------------------- */
-
-.footer-bullet-list {
-  list-style-type: square;
-  list-style-position: inside;
-  margin-bottom: 1rem;
-}
-
-.footer-bullet-list .footer-item {
-  margin-bottom: 0.25rem;
-  padding-left: 0.5rem;
-  text-indent: -0.5rem; /* Pulls text back toward bullet */
-}
-
 /* -------------------------------------------------------------------------- */
 /* ✨ Footer Special Elements                                                 */
 /* -------------------------------------------------------------------------- */
-
-/* Heart icon for copyright/love notes */
-.heart {
-  color: var(--color-icon-heart); /* Color for heart icon */
-}
 
 .footer-fineprint {
   font-size: 0.875rem; /* Slightly smaller for disclaimers or captions */
@@ -1554,16 +1519,27 @@ a.nav-link-primary:hover {
   font-size: 11px;
   font-weight: 300;
   color: #fff;
-  border-width: 1px;
+  border-width: 0.5px;
   border-style: solid;
   border-color: #fff;
-  border-image: none;
   padding: 5px 10px;
   border-radius: 3px;
   background-color: rgba(11, 11, 11, 0.3);
   backdrop-filter: blur(8px);
   white-space: nowrap;
   width: max-content;
+  transition:
+    filter 0.2s ease,
+    backdrop-filter 0.2s ease;
+}
+.back-to-top-button:hover {
+  filter: blur(1px);
+  color: var(--color-link-hover);
+  border-color: var(--color-link-hover);
+  backdrop-filter: blur(8px);
+  cursor:
+    url("../assets/branding-images/hovercursor.svg") 12 12,
+    auto;
 }
 
 .footer-image {
@@ -1610,6 +1586,9 @@ a.nav-link-primary:hover {
 /* ---------------------------------------------------------------------------------- */
 
 /* Wrapper for the main project section and sidebar */
+.project-page {
+  padding-top: var(--padding-jumbo);
+}
 .project-wrapper,
 .work-sidebar-wrapper {
   display: flex;
@@ -1657,7 +1636,7 @@ a.nav-link-primary:hover {
   background: var(--color-bg-project-description);
   padding: var(--padding-small);
   width: 100%;
-  grid-gap: 1rem;
+  gap: 2rem;
 }
 
 /* Column styles for one-column, two-column and four-column layouts (mobile-first) */
@@ -1721,12 +1700,18 @@ a.nav-link-primary:hover {
 }
 .project-item {
   font-size: 0.8rem;
-  line-height: 1.3;
+  line-height: 1.5;
   color: #fff;
 }
 
 .grey {
   color: #91828b;
+}
+.project-quote {
+  font-size: 1rem;
+  line-height: 1.5;
+  text-transform: uppercase;
+  text-align: center;
 }
 .nav-link-other-grey {
   color: #91828b;
@@ -1737,12 +1722,12 @@ a.nav-link-primary:hover {
 }
 
 a.nav-link-other-grey:hover {
-  color: #ff5cc0;
+  color: var(--color-nav-link-hover);
   filter: blur(1px);
   transition:
-    filter 0.3s ease,
-    transform 0.3s ease;
-  transform: rotate(-3deg) scale(1.15);
+    filter 0.2s ease,
+    transform 0.2s ease;
+  transform: skew(-15deg);
 }
 /*
 
@@ -1850,6 +1835,9 @@ a.nav-link-other-grey:hover {
 
   animation: errorBlink 1.2s steps(2, start) infinite;
 }
+.error-section {
+  margin-top: 20rem;
+}
 
 @keyframes errorBlink {
   0%,
@@ -1901,12 +1889,15 @@ to keep your styles reusable and consistent.
 .archive-headline {
   margin-top: var(--padding-medium);
   margin-bottom: 1.2rem;
+  font-size: 2rem;
 }
-
+.play-page {
+  padding: var(--padding-medium);
+}
 /*
 
 
-███████ ██   ██ ███████ ████████  ██████ ██   ██ ██████   ██████   ██████  ██   ██ 
+███████ ██   ██ ███████ ████████  ██████ ██   ██ ██████   ██████   ██████  ██   ██ 
 ██      ██  ██  ██         ██    ██      ██   ██ ██   ██ ██    ██ ██    ██ ██  ██  
 ███████ █████   █████      ██    ██      ███████ ██████  ██    ██ ██    ██ █████   
      ██ ██  ██  ██         ██    ██      ██   ██ ██   ██ ██    ██ ██    ██ ██  ██  
@@ -1930,10 +1921,6 @@ to keep your styles reusable and consistent.
 ██      ██ ███████ ██████  ██ ██   ██      ██████   ██████  ███████ ██   ██ ██ ███████ ███████ 
 
 */
-
-/* Media Queries for Layout Adjustments */
-
-/* Medium devices (tablets, 768px and up) */
 
 @media (min-width: 768px) {
   /* TODO: Adjust  layout for tablets */
@@ -1978,7 +1965,7 @@ to keep your styles reusable and consistent.
     padding: var(--padding-small);
   }
   .about-row {
-    font-size: 0.9rem;
+    font-size: 0.8rem;
   }
   .about-love span {
     font-size: 0.8rem;
@@ -2036,15 +2023,12 @@ to keep your styles reusable and consistent.
   }
 
   .hero {
-    min-height: 10vh;
-    max-height: 15vh;
+    height: 17vh;
+    margin-bottom: 1.5rem;
   }
 
   .hero-headline-wrapper {
-    padding-top: var(--padding-jumbo);
-    padding-bottom: var(--padding-jumbo);
-    padding-left: var(--padding-ultra);
-    padding-right: var(--padding-ultra);
+    padding-bottom: var(--padding-small);
   }
   .error-headline-wrapper {
     padding-top: var(--padding-small);
@@ -2080,7 +2064,6 @@ to keep your styles reusable and consistent.
   .portfolio,
   .project-wrapper,
   .work-sidebar-wrapper {
-    padding: var(--padding-small);
     margin-bottom: 3rem;
     padding-top: 0rem;
   }
@@ -2090,6 +2073,9 @@ to keep your styles reusable and consistent.
   .project-wrapper,
   .work-sidebar-wrapper {
     flex-direction: row;
+  }
+  .project-page {
+    padding-top: var(--padding-small);
   }
 
   /* Project Full Width Styles */
@@ -2144,11 +2130,12 @@ to keep your styles reusable and consistent.
   }
 
   .arrow:hover {
-    color: #ff5cc0;
+    color: var(--color-nav-link-hover);
+    filter: blur(1px);
     transition:
-      filter 0.3s ease,
-      transform 0.3s ease;
-    transform: rotate(-3deg) scale(1.15);
+      filter 0.2s ease,
+      transform 0.2s ease;
+    transform: skew(-15deg);
   }
 
   /* About Page Grid for Large Devices */
