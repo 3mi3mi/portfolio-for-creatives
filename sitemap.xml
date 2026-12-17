@@ -4,47 +4,52 @@
 
   <url>
        <loc>https://emilynlai.online/</loc>
-       <lastmod>2026-11-25T19:27:04+00:00</lastmod>
+       <lastmod>2026-12-11T16:09:49+00:00</lastmod>
        <priority>1.0000</priority>
   </url>
   <url>
+       <loc>https://emilynlai.online/index.html</loc>
+       <lastmod>2026-12-11T16:10:26+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
        <loc>https://emilynlai.online/about.html</loc>
-       <lastmod>2026-11-25T19:27:04+00:00</lastmod>
+       <lastmod>2026-12-11T16:11:00+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://emilynlai.online/archive.html</loc>
-       <lastmod>2026-11-25T19:27:04+00:00</lastmod>
+       <lastmod>2026-12-11T16:10:25+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://emilynlai.online/conflux-corps.html</loc>
-       <lastmod>2026-11-25T19:27:04+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://emilynlai.online/prodigy.html</loc>
-       <lastmod>2026-11-25T19:27:04+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://emilynlai.online/fruition-movement.html</loc>
-       <lastmod>2026-11-25T19:27:04+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://emilynlai.online/bitter-good.html</loc>
-       <lastmod>2026-11-25T19:27:04+00:00</lastmod>
+       <lastmod>2026-12-11T16:09:49+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://emilynlai.online/baebae.html</loc>
-       <lastmod>2026-11-25T19:27:04+00:00</lastmod>
+       <lastmod>2026-12-11T16:11:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://emilynlai.online/fruition-movement.html</loc>
+       <lastmod>2026-12-11T16:11:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://emilynlai.online/prodigy.html</loc>
+       <lastmod>2026-12-11T16:11:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://emilynlai.online/bitter-good.html</loc>
+       <lastmod>2026-12-11T16:10:26+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://emilynlai.online/kupchi.html</loc>
-       <lastmod>2026-11-25T19:27:04+00:00</lastmod>
+       <lastmod>2026-12-11T16:11:00+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
 </urlset>
